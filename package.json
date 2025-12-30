@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "elysia": "^1.4.19"
+  },
+  "name": "elysia-keyval",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
